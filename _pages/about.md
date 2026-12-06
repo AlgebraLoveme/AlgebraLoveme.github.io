@@ -45,6 +45,7 @@ Equal contributions are marked by *. All published works are open-sourced (if ap
 
 <div class="publication-list" role="region" aria-labelledby="preprints" tabindex="0" markdown="1">
 
+- **Yuhao Mao**\*, Chenhao Sun\*, Yani Zhang, Martin Vechev, [HumanLean: Faithful Lean Formalization for Human Proof Review](https://files.sri.inf.ethz.ch/website/papers/yuhao2026humanlean.pdf), preprint.
 - Shengpu Wang, **Yuhao Mao**, Yani Zhang, Martin Vechev, [Learning Compact Boolean Networks](https://arxiv.org/abs/2602.05830), preprint.
 - Ping He, **Yuhao Mao**, Changjiang Li, Lorenzo Cavallaro, Ting Wang, Shouling Ji, [On the Security Risks of ML-based Malware Detection Systems: A Survey](https://arxiv.org/abs/2505.10903), preprint.
 
