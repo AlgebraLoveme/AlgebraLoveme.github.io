@@ -57,7 +57,7 @@ Equal contributions are marked by *. All published works are open-sourced (if ap
 
 - **Yuhao Mao**\*, Yani Zhang\*, Martin Vechev, [On the Expressiveness of Multi-Neuron Convex Relaxations](https://arxiv.org/abs/2410.06816), [The Fourteenth International Conference on Learning Representations](https://iclr.cc/Conferences/2026) (ICLR'26).
 <span style="display:inline-flex; align-items:center; gap:4px; position:relative; top:-0.1em;">
-  <a href="https://github.com/yanizhang233/Multi-Neuron-Expressivity">
+  <a href="https://github.com/AlgebraLoveme/multineuron-formalization">
     <img src="../assets/lean-mark.png" alt="Formal proof in Lean" style="height:1em;"/>
   </a>
   <a href="../assets/files/multineuron_ICLR_poster.pdf">
@@ -74,6 +74,9 @@ We examine fundamental limits of a popular family of techniques (''convex relaxa
 <span style="display:inline-flex; align-items:center; gap:4px; position:relative; top:-0.1em;">
   <a href="https://github.com/eth-sri/Dual-Randomized-Smoothing">
     <img src="../assets/github-mark.png" alt="Code" style="height:1em;"/>
+  </a>
+  <a href="https://github.com/AlgebraLoveme/dual-rs-formalization">
+    <img src="../assets/lean-mark.png" alt="Formal proof in Lean" style="height:1em;"/>
   </a>
   <a href="../assets/files/DualRS_ICLR_poster.pdf">
     <img src="../assets/poster-icon.png" alt="Poster" style="height:1em;"/>
@@ -131,6 +134,9 @@ We address a puzzling issue in methods that aim to train neural networks with pr
 <span style="display:inline-flex; align-items:center; gap:4px; position:relative; top:-0.1em;">
   <a href="https://github.com/eth-sri/ibp-propagation-tightness">
     <img src="../assets/github-mark.png" alt="Code" style="height:1em;"/>
+  </a>
+  <a href="https://github.com/AlgebraLoveme/ibp-theory-formalization">
+    <img src="../assets/lean-mark.png" alt="Formal proof in Lean" style="height:1em;"/>
   </a>
   <a href="../assets/files/PI_ICLR_poster.pdf">
     <img src="../assets/poster-icon.png" alt="Poster" style="height:1em;"/>
